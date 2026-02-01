@@ -1,1 +1,1 @@
-# Smart_Study_Planner
+A smart and interactive study planning web application that helps students manage tasks, track study sessions, follow Pomodoro technique, and maintain consistency with streaks and progress tracking.# Smart_Study_Planner
