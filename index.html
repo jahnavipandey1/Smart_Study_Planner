@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Productivity Planner 🌿</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app">
+
+  <h1>🌿 Smart Study Planner</h1>
+
+  <!-- STREAK -->
+  <div class="streak">
+    🔥 Streak: <span id="streakCount">0</span> days
+  </div>
+
+  <!-- TODO INPUT -->
+  <div class="input-section">
+    <input id="taskInput" placeholder="Add task..." />
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+    <input type="date" id="dateInput" />
+    <button id="addBtn">Add</button>
+  </div>
+
+  <!-- FILTER -->
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="pending">Pending</button>
+    <button data-filter="completed">Done</button>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="progress-bar"><div id="progress"></div></div>
+  <p id="progressText"></p>
+
+  <!-- TASK LIST -->
+  <ul id="taskList"></ul>
+
+
+  <!-- 🍅 POMODORO -->
+  <div class="pomodoro">
+    <h2>🍅 Pomodoro Timer</h2>
+    <h1 id="timer">25:00</h1>
+
+    <div class="timer-buttons">
+      <button id="start">Start</button>
+      <button id="pause">Pause</button>
+      <button id="resetTimer">Reset</button>
+    </div>
+
+    <p>Sessions done: <span id="sessions">0</span></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
